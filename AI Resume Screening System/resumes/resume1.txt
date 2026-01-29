@@ -1,0 +1,18 @@
+Name: Rahul Sharma
+
+Profile:
+AI and Machine Learning Engineer with strong knowledge of Python, Data Science, and NLP.
+
+Skills:
+Python, Machine Learning, Deep Learning, NLP, Scikit-learn, Pandas, NumPy, TensorFlow
+
+Experience:
+Built a spam detection system using Naive Bayes.
+Developed a movie recommendation system using TF-IDF and cosine similarity.
+Worked on chatbot development project.
+
+Education:
+B.Tech in Computer Science
+
+Projects:
+AI Chatbot, Resume Screening System, Spam Classifier

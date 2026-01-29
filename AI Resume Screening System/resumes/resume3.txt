@@ -1,0 +1,18 @@
+Name: Priya Singh
+
+Profile:
+Data Analyst with experience in data processing and visualization.
+
+Skills:
+Python, Pandas, NumPy, Excel, Power BI, SQL, Data Cleaning, Data Visualization
+
+Experience:
+Worked on sales data analysis project.
+Built dashboards in Power BI.
+Performed data cleaning and reporting.
+
+Education:
+B.Sc in Computer Science
+
+Projects:
+Sales Analysis System, Data Visualization Dashboard

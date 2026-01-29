@@ -1,0 +1,18 @@
+Name: Aman Verma
+
+Profile:
+Frontend and Backend Web Developer.
+
+Skills:
+HTML, CSS, JavaScript, React, Node.js, MongoDB, MySQL, PHP
+
+Experience:
+Built e-commerce website.
+Created portfolio websites.
+Worked on admin dashboard systems.
+
+Education:
+BCA
+
+Projects:
+E-commerce Website, Portfolio Website, Blog System
